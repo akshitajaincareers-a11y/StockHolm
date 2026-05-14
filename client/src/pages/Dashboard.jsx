@@ -152,9 +152,6 @@ const Dashboard = () => {
     borderBottom: '1px solid #e2e8f0',
   };
 
-  const tableRowHoverStyle = {
-    backgroundColor: '#f8fafc',
-  };
 
   const tableCellStyle = {
     padding: '1rem',

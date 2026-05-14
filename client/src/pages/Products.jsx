@@ -12,9 +12,10 @@ const Products = () => {
   const [message, setMessage] = useState({ type: '', text: '' });
   const [saving, setSaving] = useState(false);
 
-  useEffect(() => {
-    fetchProducts();
-  }, []);
+// eslint-disable-next-line react-hooks/exhaustive-deps
+useEffect(() => {
+  fetchProducts();
+}, []);
 
   // Filter products client-side
   useEffect(() => {
